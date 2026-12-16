@@ -5,9 +5,9 @@
 [![Discord](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/social/discord-plural_vector.svg)](https://discord.gg/k5WPk93K7b)
 [![ModDex](https://moddex.gg/badges/projects/modern-warfare-cubed/rating.svg?style=devin)](https://moddex.gg/mod/modern-warfare-cubed)
 
-# Modern Warfare Cubed
+# The Hellsbane Mafia: Gun Mod
 
-**Modern Warfare Cubed** is a fork of the popular [Vic's Modern Warfare Mod](https://www.curseforge.com/minecraft/mc-mods/vics-modern-warfare-mod) which is now discontinued aiming to improve and expand upon the experience.
+**The Hellsbane Mafia: Gun Mod** is a renamed build of Modern Warfare Cubed, a fork of the popular [Vic's Modern Warfare Mod](https://www.curseforge.com/minecraft/mc-mods/vics-modern-warfare-mod).
 
 ![Features Showcase](https://github.com/Cubed-Development/Modern-Warfare-Cubed/assets/82710983/f7049789-86c8-41a0-8d99-a8ed545f5659)
 

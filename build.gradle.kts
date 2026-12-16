@@ -14,6 +14,7 @@ group = "com.paneedah"
 version = "0.2-Dev-8" // Versioning must follow Ragnarök versioning convention: https://github.com/Red-Studio-Ragnarok/Commons/blob/main/Ragnar%C3%B6k%20Versioning%20Convention.md
 
 val id = "mwc"
+val modName = "The Hellsbane Mafia: Gun Mod"
 val plugin = "${project.group}.${id}.asm.MWCPlugin"
 
 val redCoreVersion = "0.7.1"
@@ -89,7 +90,7 @@ buildConfig {
 
     // Details
     buildConfigField("ID", id)
-    buildConfigField("NAME", project.name)
+    buildConfigField("NAME", modName)
     buildConfigField("VERSION", project.version.toString())
 
     // Versions
@@ -122,7 +123,7 @@ tasks {
     processResources {
         val expandProperties = mapOf(
             "version" to project.version,
-            "name" to project.name,
+            "name" to modName,
             "id" to id
         )
 
@@ -146,7 +147,11 @@ tasks {
             )
         }
 
-        archiveBaseName.set(archiveBaseName.get().replace(" ", "-"))
+        archiveBaseName.set(
+            archiveBaseName.get()
+                .replace(" ", "-")
+                .replace(":", "-")
+        )
     }
 
     withType<JavaCompile>{

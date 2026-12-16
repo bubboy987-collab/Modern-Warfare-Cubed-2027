@@ -1,4 +1,4 @@
-rootProject.name = "Modern Warfare Cubed"
+rootProject.name = "The-Hellsbane-Mafia-Gun-Mod"
 
 pluginManagement {
     repositories {
